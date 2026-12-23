@@ -7,7 +7,7 @@
 <meta name="description" content="Shivam Gupta — Product Manager. Dubai, UAE · India. Pick a theme.">
 <script>(function(){var q=new URLSearchParams(location.search).get('theme'),s;try{s=localStorage.getItem('theme')}catch(e){}document.documentElement.dataset.theme=q||s||'nf'})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Space+Grotesk:wght@500;700&family=Sora:wght@400;600;800&family=Oswald:wght@500;700&family=Cinzel:wght@600;800&family=EB+Garamond:wght@400;500&family=Barlow+Condensed:ital,wght@0,500;0,700;0,800;1,800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Space+Grotesk:wght@500;700&family=Sora:wght@400;600;800&family=Oswald:wght@500;700&family=Cinzel:wght@600;800&family=EB+Garamond:wght@400;500&family=Barlow+Condensed:ital,wght@0,500;0,700;0,800;1,800&family=Silkscreen:wght@400;700&family=VT323&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
 :root{--fb:Inter,system-ui,sans-serif;--fh:var(--fb);--hw:800;--ht:none;--hs:normal;--ls:-.03em;--r:12px;--br:4px;--line:rgba(255,255,255,.14);--nc:currentColor;--on:#fff;--src:var(--tx2);--sh:transparent;--mc:var(--ac);--ey:var(--ac)}
@@ -29,7 +29,14 @@ nav{display:flex;align-items:center;justify-content:space-between;gap:20px;heigh
 .lk{display:flex;gap:30px;font:600 13px var(--fh);letter-spacing:.12em;text-transform:uppercase;color:var(--tx2)}
 .b{display:inline-block;padding:14px 28px;background:var(--ac);color:var(--on);font:700 14px var(--fh);letter-spacing:.1em;text-transform:uppercase;border-radius:var(--br);box-shadow:5px 5px 0 var(--sh);border:2px solid var(--ac)}
 .b.o{background:none;color:var(--tx);border-color:var(--tx)}.b.s{padding:9px 20px;font-size:12px}
-.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;padding:64px 0 72px;align-items:center}
+/* theme picker bar in top dead space with optical color blend */
+.th-wrap{display:flex;justify-content:center;position:sticky;top:10px;z-index:50;padding:4px 16px 0;pointer-events:none}
+#th{pointer-events:auto;display:flex;gap:4px;padding:5px;max-width:94vw;overflow-x:auto;scrollbar-width:none;background:color-mix(in srgb,var(--bg) 68%,rgba(128,128,128,.24));-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1px solid color-mix(in srgb,var(--tx) 14%,transparent);border-radius:999px;box-shadow:0 8px 28px color-mix(in srgb,var(--bg) 55%,rgba(0,0,0,.22));transition:background .3s ease,border-color .3s ease,box-shadow .3s ease}
+#th::-webkit-scrollbar{display:none}
+#th button{flex:none;border:0;background:none;color:color-mix(in srgb,var(--tx) 82%,transparent);font:600 13px Inter,system-ui,sans-serif;letter-spacing:-.01em;padding:8px 15px;border-radius:999px;cursor:pointer;white-space:nowrap;transition:background .22s ease,color .22s ease,transform .15s ease}
+#th button:hover{background:color-mix(in srgb,var(--tx) 12%,transparent);color:var(--tx)}
+#th button.on{background:color-mix(in srgb,var(--tx) 90%,var(--ac) 10%);color:var(--bg);box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;padding:34px 0 64px;align-items:center}
 .ey{font:600 13px var(--fh);letter-spacing:.18em;text-transform:uppercase;color:var(--ey)}
 .nm{font:var(--hw) clamp(60px,10vw,128px)/.98 var(--fh);letter-spacing:var(--ls);text-transform:var(--ht);font-style:var(--hs);margin:18px 0 0}.nm span{color:var(--hl)}
 .hero p{font-size:21px;line-height:1.45;max-width:620px;margin-top:22px}.hero p+p{font-size:18px;color:var(--tx2);margin-top:10px}.hero p b{color:var(--hl);font-weight:600}
@@ -55,7 +62,7 @@ h2{font:var(--hw) clamp(36px,5.2vw,64px)/1.05 var(--fh);letter-spacing:var(--ls)
 .aw{display:grid;grid-template-columns:140px 1fr;gap:24px;padding:24px 0;border-top:1px solid var(--line)}.aw b{display:block;font:var(--hw) 20px var(--fh);text-transform:var(--ht);font-style:var(--hs)}.aw span{color:var(--tx2)}.aw .y{font:600 13px var(--fh);color:var(--tx2)}
 .tq{display:grid;grid-template-columns:1fr 300px;gap:56px;padding:44px 0;border-top:1px solid var(--line)}.tq blockquote{font-size:19px;line-height:1.65}.tq blockquote p+p{margin-top:1em}.tq b{display:block;font:var(--hw) 20px var(--fh);text-transform:var(--ht);font-style:var(--hs)}.tq span{display:block;color:var(--tx2);font-size:14px;margin-top:4px}.tq small{display:block;margin-top:10px;color:var(--ac);font:600 12px var(--fh);letter-spacing:.1em;text-transform:uppercase}
 .ct{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}.ct h2{margin:0}.ct p{color:var(--tx2);margin-top:20px;max-width:420px}.ct a.l{display:flex;justify-content:space-between;padding:22px 0;border-top:1px solid var(--line);font:var(--hw) 20px var(--fh);text-transform:var(--ht)}.ct a.l span{font:400 13px var(--fb);color:var(--tx2);text-transform:none}
-footer{padding:28px 0 90px;border-top:1px solid var(--line);color:var(--tx2);font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--tx2);font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 /* ===== theme details ===== */
 [data-theme=col] .it:nth-child(8n+1){background:#E50914;color:#fff}[data-theme=col] .it:nth-child(8n+2){background:#6C47FF;color:#fff}[data-theme=col] .it:nth-child(8n+3){background:#C6FF3D;color:#0B0B12}[data-theme=col] .it:nth-child(8n+4){background:#FFB020;color:#0B0B12}[data-theme=col] .it:nth-child(8n+5){background:#3EC1FF;color:#0B0B12}[data-theme=col] .it:nth-child(8n+6){background:#FF4FA3;color:#0B0B12}[data-theme=col] .it:nth-child(8n+7){background:#F4F4F8;color:#0B0B12}[data-theme=col] .it:nth-child(8n){background:#FF7A45;color:#0B0B12}[data-theme=col] .it i{color:inherit}
 [data-theme=col] .k:nth-child(4n+1){background:#C6FF3D;color:#0B0B12}[data-theme=col] .k:nth-child(4n+2){background:#3EC1FF;color:#0B0B12}[data-theme=col] .k:nth-child(4n+3){background:#FF4FA3;color:#0B0B12}[data-theme=col] .k:nth-child(4n){background:#FFB020;color:#0B0B12}[data-theme=col] .k em,[data-theme=col] .k i{color:inherit}
@@ -75,10 +82,45 @@ footer{padding:28px 0 90px;border-top:1px solid var(--line);color:var(--tx2);fon
 .cw{animation:wave 1.8s ease-in-out infinite}.lp{animation:lamp 1.4s ease-in-out infinite alternate}.ball{animation:kick 4.6s linear infinite}.spin{animation:spin .7s linear infinite}.shd{animation:shd 4.6s linear infinite}.net{transform-box:fill-box;transform-origin:0 50%;animation:ripple 4.6s linear infinite}.cf{transform-box:fill-box;transform-origin:50% 50%;animation:conf 5s linear infinite}
 .tkb{background:#A50044;height:56px;overflow:hidden;align-items:center}.tk{display:flex;width:max-content;animation:tick 24s linear infinite;font:italic 800 28px 'Barlow Condensed',sans-serif;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;color:#fff}.tk span{padding:0 22px}.tk em{color:#EDBB00;font-style:normal}
 @keyframes march{to{background-position:24px 0}}@keyframes slide{to{background-position:56px 0}}@keyframes rise{from{transform:translateY(0);opacity:.9}to{transform:translateY(-52px);opacity:0}}@keyframes drive{from{transform:translateX(-260px)}to{transform:translateX(1500px)}}@keyframes puff{from{transform:scale(.4);opacity:.7}to{transform:translateX(-34px) scale(1.7);opacity:0}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes road{to{background-position:-72px 0}}@keyframes wave{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}@keyframes lamp{from{opacity:.5}to{opacity:1}}@keyframes kick{0%{transform:translate(60px,292px);opacity:1}20%{transform:translate(140px,232px)}40%{transform:translate(220px,190px)}60%{transform:translate(310px,168px)}80%{transform:translate(400px,172px)}88%{transform:translate(466px,190px)}96%{transform:translate(470px,214px);opacity:1}99%{transform:translate(470px,216px);opacity:0}100%{transform:translate(60px,292px);opacity:0}}@keyframes shd{0%{transform:translateX(60px)}88%,100%{transform:translateX(466px)}}@keyframes ripple{0%,86%{transform:scaleX(1)}90%{transform:scaleX(1.16)}96%{transform:scaleX(.98)}100%{transform:scaleX(1)}}@keyframes conf{from{transform:translate(0,-20px) rotate(0)}to{transform:translate(16px,360px) rotate(540deg)}}@keyframes tick{to{transform:translateX(-50%)}}
-/* theme picker */
-#th{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:50;display:flex;gap:6px;padding:6px;max-width:94vw;overflow-x:auto;background:rgba(18,18,18,.94);border:1px solid rgba(255,255,255,.22);border-radius:99px;box-shadow:0 8px 30px rgba(0,0,0,.45)}
-#th button{flex:none;border:0;background:none;color:#fff;font:600 13px Inter,sans-serif;padding:8px 14px;border-radius:99px;cursor:pointer;white-space:nowrap}#th button:hover{background:rgba(255,255,255,.14)}#th button.on{background:#fff;color:#111}
-@media(max-width:900px){.c{padding:0 22px}.lk{display:none}.hero,.two,.two2,.ct,.tq,.row,.aw{grid-template-columns:1fr;gap:24px}.m{grid-template-columns:1fr 1fr}.nm{font-size:64px}.des{display:none!important}}
+
+/* ===== fidelity fixes + Nokia 3310 theme ===== */
+[data-theme=nok]{--bg:#162F66;--tx:#C7F0D8;--tx2:#C7F0D8;--ac:#C7F0D8;--hl:#C7F0D8;--on:#43523D;--fb:VT323,monospace;--fh:Silkscreen,monospace;--hw:700;--ht:uppercase;--ls:0;--r:0;--br:0;--card:#C7F0D8;--card2:#C7F0D8;--line:rgba(199,240,216,.35);--mc:#C7F0D8;--ey:#C7F0D8}
+.nm i{font-style:inherit}.pm{display:none}.eb{display:flex;align-items:center;gap:20px}
+[data-theme=bb] .nm i,[data-theme=bb] .pm{display:inline-block;position:relative;background:#167A33;border:5px solid #fff;padding:0 .1em;margin-right:.05em;font-style:normal}
+[data-theme=bb] .nm i::before,[data-theme=bb] .pm::before{content:attr(data-n);position:absolute;top:6px;left:10px;font:600 15px Inter,sans-serif;letter-spacing:0}
+[data-theme=bb] .pm{display:flex;width:78px;height:88px;border-width:2px;align-items:flex-end;justify-content:center;padding:0 0 6px;font:700 44px/1 Oswald,sans-serif;margin:0}
+[data-theme=bb] .pm::before{top:8px;left:12px;font-size:13px}[data-theme=bb] .nm span{color:inherit}
+[data-theme=fcb] .eb .ey{background:#A50044;color:#fff;padding:6px 16px;font-size:20px}
+[data-theme=fcb] .ex{background:#F4F6FA;color:#0B1F3F}[data-theme=fcb] .ex p{color:#2B3D5C}[data-theme=fcb] .ex .tg span{border-color:#B9C4D9;color:#1D3358}[data-theme=fcb] .ex .m b{color:#A50044}[data-theme=fcb] .ex .m div{color:#3D4F70}[data-theme=fcb] .ex:last-child .bd{background:#004D98;color:#fff}[data-theme=fcb] .ex h3{font-size:36px;line-height:1.05}
+[data-theme=fcb] .k::before{content:"";display:block;height:8px;margin:-28px -28px 16px;background:repeating-linear-gradient(90deg,#004D98 0 28px,#A50044 28px 56px)}[data-theme=fcb] .k i{font:800 54px/1 var(--fh);font-style:italic;color:#EDBB00}[data-theme=fcb] .k em{color:#A9B9D3}[data-theme=fcb] .go{background:#EDBB00;color:#001B3D;border:0}
+[data-theme=fcb] .it::after{content:"#0" counter(r);position:absolute;top:18px;right:22px;font:700 20px 'Barlow Condensed';color:#A9B9D3}
+
+/* Nokia 3310 hero first-slide layout fix: phone on left, LCD card + stats + chip on right */
+.snk svg{max-width:340px;margin:0 auto}[data-theme=nok] .snk{display:block}
+[data-theme=nok] body{font-size:24px;line-height:1.15}[data-theme=nok] h2{font-size:clamp(28px,4vw,46px)}[data-theme=nok] .two,[data-theme=nok] .row p,[data-theme=nok] .tq blockquote,[data-theme=nok] .aw span{font-size:24px}
+[data-theme=nok] .hero{grid-template-columns:360px 1fr;grid-template-areas:"phone card" "phone sts" "phone chip";gap:16px 40px;align-items:start;padding-top:26px;padding-bottom:48px}
+[data-theme=nok] .hero>div:first-child{grid-area:card;padding:0;overflow:hidden}
+[data-theme=nok] .hero>div:last-child{display:contents}
+[data-theme=nok] .snk{grid-area:phone;align-self:center}
+[data-theme=nok] .snk svg{max-width:350px;width:100%}
+[data-theme=nok] .hero .sts{grid-area:sts;margin-top:0}
+[data-theme=nok] .hero .chip{grid-area:chip;display:block;width:100%;margin-top:0;background:#C7F0D8;color:#43523D;border:0;padding:8px 16px;font-size:13px;letter-spacing:.14em}
+[data-theme=nok] .hero .nm{display:none}
+[data-theme=nok] .hero .eb{display:block}
+[data-theme=nok] .hero .ey{display:block;background:#43523D;color:#C7F0D8;padding:10px 18px;font-size:12px;letter-spacing:.14em}
+[data-theme=nok] .hero>div:first-child p{padding:0 28px;margin-top:22px;font-size:28px;line-height:1.35;color:#43523D}
+[data-theme=nok] .hero>div:first-child p+p{font-size:23px;margin-top:14px;color:#43523D}
+[data-theme=nok] .hero .ac{padding:0 28px 28px;margin-top:24px}
+[data-theme=nok] .hero .b{background:#43523D;color:#C7F0D8;border-color:#43523D;font-size:13px;padding:12px 22px}
+[data-theme=nok] .hero .b.o{background:none;color:#43523D}
+[data-theme=nok] .it,[data-theme=nok] .k,[data-theme=nok] .ex,[data-theme=nok] .st,[data-theme=nok] .hero>div:first-child{background-color:#C7F0D8;color:#43523D;background-image:linear-gradient(rgba(67,82,61,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(67,82,61,.07) 1px,transparent 1px);background-size:4px 4px}
+[data-theme=nok] .nm span,[data-theme=nok] .hero p b{color:inherit}
+[data-theme=nok] .st{text-align:center;padding:24px 16px}
+[data-theme=nok] .st:nth-child(odd){background:#43523D;background-image:none;color:#C7F0D8}[data-theme=nok] .st span{color:inherit}[data-theme=nok] .st b{font-size:44px}
+[data-theme=nok] .it{overflow:hidden}[data-theme=nok] .it p{font-size:22px}[data-theme=nok] .it i{background:#43523D;color:#C7F0D8;margin:auto -28px -28px;padding:6px 28px;font-size:13px}[data-theme=nok] .it:first-child{background:#43523D;background-image:none;color:#C7F0D8}[data-theme=nok] .it:first-child i{background:#C7F0D8;color:#43523D}
+[data-theme=nok] .ex h3,[data-theme=nok] .k h4{color:#43523D}[data-theme=nok] .ex p,[data-theme=nok] .k p{color:#43523D;font-size:22px;opacity:1}[data-theme=nok] .k i,[data-theme=nok] .k em{color:#43523D}[data-theme=nok] .bd{background:#43523D;color:#C7F0D8}[data-theme=nok] .ex .tg span{color:#43523D;border-color:#43523D}[data-theme=nok] .m div{background:#43523D;color:#C7F0D8;padding:8px 10px}[data-theme=nok] .m b{color:#C7F0D8}[data-theme=nok] .k .go{background:#43523D;color:#C7F0D8;border:0;border-radius:0}
+
+@media(max-width:900px){.c{padding:0 22px}.lk{display:none}.hero,.two,.two2,.ct,.tq,.row,.aw{grid-template-columns:1fr;gap:24px}[data-theme=nok] .hero{grid-template-columns:1fr;grid-template-areas:"phone" "card" "sts" "chip"}.m{grid-template-columns:1fr 1fr}.nm{font-size:64px}.des{display:none!important}}
 @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important}.ball{transform:translate(400px,172px)}.rv{display:none}}
 </style>
 </head>
@@ -89,14 +131,15 @@ footer{padding:28px 0 90px;border-top:1px solid var(--line);color:var(--tx2);fon
 <div class="lk"><a href="#about">About</a><a href="#journey">Journey</a><a href="#impact">Impact</a><a href="#work">Work</a><a href="#contact">Contact</a></div>
 <a href="https://www.linkedin.com/in/guptashivam2552/" target="_blank" rel="noopener" class="b s">Let's Connect</a>
 </nav></header>
+<div class="th-wrap"><nav id="th" aria-label="Choose a theme"></nav></div>
 
 <main id="top">
 <section class="c hero">
 <div>
-<div class="ey">Product Manager · Dubai, UAE · India</div>
-<h1 class="nm">Shivam<br><span>Gupta</span></h1>
+<div class="eb"><i class="pm" data-n="61">Pm</i><div class="ey">Product Manager · Dubai, UAE · India</div></div>
+<h1 class="nm"><i data-n="16">Sh</i>ivam<br><span><i data-n="79">Gu</i>pta</span></h1>
 <p>I build <b>AI-powered products</b> that scale — from enterprise manufacturing intelligence to 30M+ consumer users.</p>
-<p>Engineer by training. Product mind by design. 7+ years shipping what matters.</p>
+<p>Engineer by training. Product mind by design. 8+ years shipping what matters.</p>
 <div class="ac"><a href="#impact" class="b">See the Numbers</a><a href="https://www.linkedin.com/in/guptashivam2552/" target="_blank" rel="noopener" class="b o">Let's Connect →</a></div>
 </div>
 <div>
@@ -105,7 +148,8 @@ footer{padding:28px 0 90px;border-top:1px solid var(--line);color:var(--tx2);fon
 <g transform="translate(190,66) scale(1.25)"><path d="M45 0H75V55L116 150Q124 170 104 170H16Q-4 170 4 150L45 55Z" fill="rgba(255,255,255,.07)" stroke="#E8F5EA" stroke-width="3"/><rect y="95" width="120" height="80" fill="#2FBF5C" clip-path="url(#c1)"/><rect y="95" width="120" height="6" fill="#8CFFAA" clip-path="url(#c1)"/><circle class="bb2" cx="30" cy="150" r="5" fill="#C9FFD8" style="animation-delay:.4s"/><circle class="bb2" cx="58" cy="156" r="7" fill="#C9FFD8" style="animation-delay:1.2s"/><circle class="bb2" cx="84" cy="146" r="5" fill="#C9FFD8" style="animation-delay:2s"/></g>
 <g transform="translate(380,118)"><rect x="40" width="30" height="60" fill="rgba(255,255,255,.07)" stroke="#E8F5EA" stroke-width="3"/><circle cx="55" cy="105" r="55" fill="rgba(255,255,255,.07)" stroke="#E8F5EA" stroke-width="3"/><rect y="105" width="110" height="60" fill="#FFD100" clip-path="url(#c3)"/><circle class="bb2" cx="40" cy="140" r="5" fill="#FFF6C2" style="animation-delay:.6s"/><circle class="bb2" cx="72" cy="144" r="4" fill="#FFF6C2" style="animation-delay:1.4s"/></g></svg></div>
 <div class="sc sfc"><svg id="fs" aria-hidden="true" viewBox="0 0 510 330" style="border:1px solid #1E3E75"></svg></div>
-<div class="sts"><div class="st"><b>7+</b><span>Years in tech</span></div><div class="st"><b>30M</b><span>Users reached</span></div><div class="st"><b>95%</b><span>GenAI accuracy</span></div></div>
+<div class="sc snk"><svg id="ns" aria-hidden="true" viewBox="0 0 420 560"></svg></div>
+<div class="sts"><div class="st"><b>8+</b><span>Years in tech</span></div><div class="st"><b>30M</b><span>Users reached</span></div><div class="st"><b>95%</b><span>GenAI accuracy</span></div></div>
 <div class="chip">PM &amp; Builder · Dubai · India</div>
 </div>
 </section>
@@ -114,7 +158,7 @@ footer{padding:28px 0 90px;border-top:1px solid var(--line);color:var(--tx2);fon
 <div class="tkb"><div class="tk" id="tk"></div></div>
 
 <section class="s" id="about"><div class="c"><div class="ey">01 — About</div><h2>From code to product. <span>By choice.</span></h2>
-<div class="two"><div><p>I started as a backend engineer — writing code, living the constraints, understanding the tradeoffs. That foundation permanently changed how I think about product.</p><p>Over 7+ years I've moved from building retail systems at <strong>Cognizant</strong>, to Business Analyst and then <strong>Product Manager at Deloitte</strong> — owning full product surfaces at the intersection of AI, enterprise SaaS, and consumer scale.</p></div>
+<div class="two"><div><p>I started as a backend engineer — writing code, living the constraints, understanding the tradeoffs. That foundation permanently changed how I think about product.</p><p>Over 8+ years I've moved from building retail systems at <strong>Cognizant</strong>, to Business Analyst and then <strong>Product Manager at Deloitte</strong> — owning full product surfaces at the intersection of AI, enterprise SaaS, and consumer scale.</p></div>
 <div><p>Today I'm a PM at <strong>Almosafer</strong> — one of the GCC's largest OTAs — driving MarTech and growth across Homepage, SEO, and Communications. Before that, I shipped a knowledge-graph GenAI integration at Deloitte that hit 95% accuracy and won an award for product excellence.</p><p>I work best at the edge of technical complexity and real business impact. Driven by data, comfortable with ambiguity.</p></div></div></div></section>
 
 <section class="s" id="journey"><div class="c"><div class="ey">02 — Journey</div><h2>How I got <span>here.</span></h2>
@@ -162,15 +206,14 @@ footer{padding:28px 0 90px;border-top:1px solid var(--line);color:var(--tx2);fon
 <div><a class="l" href="mailto:gupta.shivam.2552@gmail.com">Email <span>gupta.shivam.2552@gmail.com</span></a><a class="l" href="https://www.linkedin.com/in/guptashivam2552/" target="_blank" rel="noopener">LinkedIn <span>linkedin.com/in/guptashivam2552</span></a></div></div></section>
 </main>
 <footer class="c"><span>© 2026 Shivam Gupta · Dubai, UAE</span><span>Open to opportunities</span></footer>
-<nav id="th" aria-label="Choose a theme"></nav>
 
 <script>
 (function(){
-var T={col:'Colorful',ap:'Apple',cred:'CRED',nf:'Netflix',bb:'Breaking Bad',got:'Game of Thrones',fcb:'FC Barcelona'},r=document.documentElement,b=document.getElementById('th');
+var T={col:'Colorful',ap:'Apple',cred:'CRED',nf:'Netflix',bb:'Breaking Bad',got:'Game of Thrones',fcb:'FC Barcelona',nok:'Nokia 3310'},r=document.documentElement,b=document.getElementById('th');
 function set(t,save){if(!T[t])t='nf';r.dataset.theme=t;[].forEach.call(b.children,function(x){x.classList.toggle('on',x.dataset.t===t)});if(save)try{localStorage.setItem('theme',t)}catch(e){}}
 Object.keys(T).forEach(function(k){var x=document.createElement('button');x.type='button';x.dataset.t=k;x.textContent=T[k];x.onclick=function(){set(k,1)};b.appendChild(x)});
 set(r.dataset.theme);
-/* FC Barcelona stadium scene + ticker (built here to keep the file small) */
+/* FC Barcelona stadium scene + ticker */
 var s='<rect width="510" height="136" fill="#0B2A5E"/>',i,j,c;
 [8,456].forEach(function(x){s+='<circle cx="'+(x+23)+'" cy="16" r="46" fill="#FFF3B0" opacity=".1"/><rect x="'+x+'" y="4" width="46" height="24" fill="#0A1A38"/>';for(i=0;i<6;i++)s+='<circle class="lp" cx="'+(x+8+(i%3)*15)+'" cy="'+(11+Math.floor(i/3)*11)+'" r="4" fill="#FFF3B0" style="animation-delay:-'+(i*.2).toFixed(1)+'s"/>'});
 for(j=0;j<4;j++)for(i=0;i<22;i++){c=(i*5+j*3)%11===0?'#EDBB00':((i+j)%2?'#A50044':'#004D98');s+='<circle class="cw" cx="'+(12+i*22+(j%2?11:0))+'" cy="'+(40+j*22)+'" r="8" fill="'+c+'" style="animation-delay:-'+(i*.08).toFixed(2)+'s"/>'}
@@ -179,6 +222,24 @@ s+='<rect y="128" width="510" height="10" fill="#0A1A38"/>';
 s+='<ellipse cx="220" cy="272" rx="80" ry="22" fill="none" stroke="#fff" stroke-width="3" opacity=".6"/><g class="net"><rect x="440" y="150" width="60" height="56" fill="rgba(255,255,255,.1)"/><path d="M455 150V206M470 150V206M485 150V206M440 164H500M440 178H500M440 192H500" stroke="rgba(255,255,255,.55)"/></g><path d="M440 206V150H500V206" fill="none" stroke="#fff" stroke-width="4"/><ellipse class="shd" cx="0" cy="306" rx="12" ry="4" fill="#000" opacity=".35"/><g class="ball"><g class="spin"><circle r="12" fill="#fff" stroke="#111" stroke-width="1.5"/><polygon points="0,-5 5,-1.5 3,4.5 -3,4.5 -5,-1.5" fill="#111"/><path d="M0 -5V-12M5 -1.5L11 -4M3 4.5L7 10M-3 4.5L-7 10M-5 -1.5L-11 -4" stroke="#111" stroke-width="1.2"/></g></g>';
 var k=['#004D98','#A50044','#EDBB00'];for(i=0;i<14;i++)s+='<rect class="cf" x="'+(14+i*35)+'" width="6" height="10" fill="'+k[i%3]+'" style="animation-delay:-'+((i*.37)%5).toFixed(1)+'s;animation-duration:'+(4+i%3)+'s"/>';
 document.getElementById('fs').innerHTML=s;
+
+/* Nokia 3310 SVG with signal bars, battery icon, full subtitle & T9 keypad letters */
+var n='<rect x="60" y="6" width="300" height="548" rx="64" fill="#23478F" stroke="#0F2250" stroke-width="6"/><rect x="170" y="30" width="80" height="8" rx="4" fill="#0F2250"/><rect x="84" y="56" width="252" height="204" rx="16" fill="#0A1220"/><rect x="98" y="70" width="224" height="176" fill="#C7F0D8"/>';
+/* Signal bars */
+[4,7,10,13,16].forEach(function(h,idx){n+='<rect x="'+(110+idx*6)+'" y="'+(96-h)+'" width="4" height="'+h+'" fill="#43523D"/>'});
+/* Battery icon */
+n+='<rect x="282" y="82" width="24" height="13" fill="none" stroke="#43523D" stroke-width="2"/><rect x="306" y="85" width="3" height="7" fill="#43523D"/><rect x="285" y="85" width="4" height="7" fill="#43523D"/><rect x="291" y="85" width="4" height="7" fill="#43523D"/><rect x="297" y="85" width="4" height="7" fill="#43523D"/>';
+/* Screen text */
+n+='<text x="110" y="130" font-family="Silkscreen,monospace" font-weight="700" font-size="27" fill="#43523D">SHIVAM</text><text x="110" y="160" font-family="Silkscreen,monospace" font-weight="700" font-size="27" fill="#43523D">GUPTA_</text><text x="110" y="184" font-family="VT323,monospace" font-size="16" fill="#43523D">Product Manager · Dubai, UAE ·</text><text x="110" y="201" font-family="VT323,monospace" font-size="16" fill="#43523D">India</text>';
+/* Softkey bar */
+n+='<rect x="98" y="218" width="224" height="28" fill="#43523D"/><text x="108" y="236" font-family="Silkscreen,monospace" font-size="11" fill="#C7F0D8">MENU</text><text x="312" y="236" text-anchor="end" font-family="Silkscreen,monospace" font-size="11" fill="#C7F0D8">CONNECT</text>';
+/* Call / D-pad buttons */
+n+='<rect x="96" y="278" width="58" height="26" rx="13" fill="#AAB4C0"/><rect x="266" y="278" width="58" height="26" rx="13" fill="#AAB4C0"/><ellipse cx="210" cy="292" rx="40" ry="22" fill="#C3CBD4" stroke="#8E99A7" stroke-width="3"/>';
+/* Keypad with T9 sub-labels */
+var sub=['','abc','def','ghi','jkl','mno','pqrs','tuv','wxyz','','',''];
+'123456789*0#'.split('').forEach(function(d,q){var cx=96+(q%3)*78,cy=330+Math.floor(q/3)*52,l=sub[q];n+='<rect x="'+cx+'" y="'+cy+'" width="68" height="40" rx="12" fill="#AAB4C0"/><text x="'+(cx+34)+'" y="'+(cy+(l?20:26))+'" text-anchor="middle" font-family="Silkscreen,monospace" font-weight="700" font-size="14" fill="#162F66">'+d+'</text>'+(l?'<text x="'+(cx+34)+'" y="'+(cy+33)+'" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="9" fill="#162F66">'+l+'</text>':'')});
+document.getElementById('ns').innerHTML=n;
+
 var u='<span>Product Manager · Dubai, UAE · India</span><em>◆</em>',t='';for(i=0;i<12;i++)t+=u;document.getElementById('tk').innerHTML=t;
 })();
 </script>
