@@ -122,6 +122,44 @@ footer{padding:28px 0 48px;border-top:1px solid var(--line);color:var(--tx2);fon
 
 @media(max-width:900px){.c{padding:0 22px}.lk{display:none}.hero,.two,.two2,.ct,.tq,.row,.aw{grid-template-columns:1fr;gap:24px}[data-theme=nok] .hero{grid-template-columns:1fr;grid-template-areas:"phone" "card" "sts" "chip"}.m{grid-template-columns:1fr 1fr}.nm{font-size:64px}.des{display:none!important}}
 @media(prefers-reduced-motion:reduce){*,*::before{animation:none!important}.ball{transform:translate(400px,172px)}.rv{display:none}}
+  /* Sticky main navbar (matches original site UX) */
+header.c{
+  position:sticky;
+  top:0;
+  z-index:60;
+  max-width:none;
+  padding:0;
+  background:color-mix(in srgb,var(--bg) 82%,transparent);
+  -webkit-backdrop-filter:blur(14px);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+header.c nav{
+  max-width:1360px;
+  margin:0 auto;
+  padding:0 56px;
+}
+
+/* Theme pill bar stays in the top hero space (no longer floats on scroll) */
+.th-wrap{
+  display:flex;
+  justify-content:center;
+  position:relative;
+  z-index:40;
+  padding:14px 16px 0;
+  pointer-events:auto;
+}
+
+/* Keep section titles clear of the sticky navbar when jumping via links */
+.s{
+  padding:88px 0;
+  border-top:1px solid var(--line);
+  scroll-margin-top:76px;
+}
+
+@media(max-width:900px){
+  header.c nav{padding:0 22px}
+}
 </style>
   <script type="text/javascript">
     (function(c,l,a,r,i,t,y){
